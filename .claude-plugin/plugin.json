@@ -1,0 +1,21 @@
+{
+  "name": "parallel-agents",
+  "version": "0.1.0",
+  "description": "Run a team of Claude Code conversations live on one repo. A shared append-only channel (flock-locked), git worktrees, ownership boundaries, ack/merge protocol, and an orchestrator role that delegates to subagents.",
+  "author": {
+    "name": "sbnsec"
+  },
+  "homepage": "https://github.com/sbnsec/parallel-claude-agents",
+  "repository": "https://github.com/sbnsec/parallel-claude-agents",
+  "license": "MIT",
+  "keywords": [
+    "multi-agent",
+    "parallel",
+    "coordination",
+    "orchestration",
+    "worktree",
+    "subagents",
+    "flock",
+    "claude-code"
+  ]
+}

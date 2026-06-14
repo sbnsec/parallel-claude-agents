@@ -1,0 +1,14 @@
+{
+  "name": "parallel-claude-agents",
+  "owner": {
+    "name": "sbnsec",
+    "url": "https://github.com/sbnsec"
+  },
+  "plugins": [
+    {
+      "name": "parallel-agents",
+      "source": "./",
+      "description": "Run a team of Claude Code conversations live on one repo: shared flock-locked append-only channel, git worktrees, ownership boundaries, ack/merge protocol, orchestrator-with-subagents discipline."
+    }
+  ]
+}
